@@ -48,3 +48,13 @@ desktop.ini
 logs/
 downloads/
 screenshots/
+
+
+.venv/
+.env
+__pycache__/
+*.pyc
+config/api_keys.json
+memory/*.json
+memory/tasks/
+ira/
